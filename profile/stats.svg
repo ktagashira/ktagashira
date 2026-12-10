@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Keisuke Tagashira's GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 2659, Total PRs: 1769, Total Issues: 678, Contributed to (last year): 47</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 2670, Total PRs: 1773, Total Issues: 685, Contributed to (last year): 47</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 102.84208260741944;
+        stroke-dashoffset: 102.8412918926713;
       }
     }
   
@@ -207,7 +207,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >678</text>
+      >685</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
